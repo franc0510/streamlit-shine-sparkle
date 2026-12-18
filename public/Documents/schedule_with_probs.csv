@@ -1,46 +1,77 @@
 match_date_utc,league,bo_format,team1,team2,proba_team1,proba_team2,last_proba_team1,last_proba_team2,used_team1,used_team2,conf_team1,conf_team2,model_info,status,debug_error,symmetry_check
-2027-01-15T16:00:00+00:00,LEC,BO3,Team Vitality,GIANTX,0.535643,0.464357,0.535643,0.464357,Team Vitality,GiantX,1.0,1.0,GameModelV5_LGBM+XGB+CAT,ok,,ok
-2027-01-15T18:15:00+00:00,LEC,BO3,Movistar KOI,Karmine Corp,0.26823,0.73177,0.26823,0.73177,Movistar KOI,Karmine Corp,1.0,1.0,GameModelV5_LGBM+XGB+CAT,ok,,ok
-2027-01-16T16:00:00+00:00,LEC,BO3,Shifters,Natus Vincere,0.294456,0.705544,0.294456,0.705544,Shifters,Natus Vincere,1.0,1.0,GameModelV5_LGBM+XGB+CAT,ok,,ok
-2027-01-16T18:15:00+00:00,LEC,BO3,G2 Esports,Team Heretics,0.890621,0.109379,0.890621,0.109379,G2 Esports,Team Heretics,1.0,1.0,GameModelV5_LGBM+XGB+CAT,ok,,ok
-2027-01-17T16:00:00+00:00,LEC,BO3,GIANTX,SK Gaming,0.681249,0.318751,0.681249,0.318751,GiantX,SK Gaming,1.0,1.0,GameModelV5_LGBM+XGB+CAT,ok,,ok
-2027-01-17T18:15:00+00:00,LEC,BO3,Karmine Corp,Fnatic,0.809212,0.190788,0.809212,0.190788,Karmine Corp,Fnatic,1.0,1.0,GameModelV5_LGBM+XGB+CAT,ok,,ok
-2027-01-18T16:00:00+00:00,LEC,BO3,Team Heretics,Shifters,0.337845,0.662155,0.337845,0.662155,Team Heretics,Shifters,1.0,1.0,GameModelV5_LGBM+XGB+CAT,ok,,ok
-2027-01-18T18:15:00+00:00,LEC,BO3,Fnatic,Movistar KOI,0.403301,0.596699,0.403301,0.596699,Fnatic,Movistar KOI,1.0,1.0,GameModelV5_LGBM+XGB+CAT,ok,,ok
-2027-01-21T16:00:00+00:00,LEC,BO3,Shifters,SK Gaming,0.492985,0.507015,0.492985,0.507015,Shifters,SK Gaming,1.0,1.0,GameModelV5_LGBM+XGB+CAT,ok,,ok
-2027-01-21T18:15:00+00:00,LEC,BO3,Natus Vincere,GIANTX,0.592345,0.407655,0.592345,0.407655,Natus Vincere,GiantX,1.0,1.0,GameModelV5_LGBM+XGB+CAT,ok,,ok
-2027-01-22T16:00:00+00:00,LEC,BO3,Team Vitality,Fnatic,0.575868,0.424132,0.575868,0.424132,Team Vitality,Fnatic,1.0,1.0,GameModelV5_LGBM+XGB+CAT,ok,,ok
-2027-01-22T18:15:00+00:00,LEC,BO3,SK Gaming,Karmine Corp,0.097069,0.902931,0.097069,0.902931,SK Gaming,Karmine Corp,1.0,1.0,GameModelV5_LGBM+XGB+CAT,ok,,ok
-2027-01-23T16:00:00+00:00,LEC,BO3,GIANTX,G2 Esports,0.249328,0.750672,0.249328,0.750672,GiantX,G2 Esports,1.0,1.0,GameModelV5_LGBM+XGB+CAT,ok,,ok
-2027-01-23T18:15:00+00:00,LEC,BO3,Team Heretics,Movistar KOI,0.156814,0.843186,0.156814,0.843186,Team Heretics,Movistar KOI,1.0,1.0,GameModelV5_LGBM+XGB+CAT,ok,,ok
-2027-01-24T13:00:00+00:00,LEC,BO3,SK Gaming,Natus Vincere,0.257653,0.742347,0.257653,0.742347,SK Gaming,Natus Vincere,1.0,1.0,GameModelV5_LGBM+XGB+CAT,ok,,ok
-2027-01-24T15:15:00+00:00,LEC,BO3,Fnatic,Shifters,0.688916,0.311084,0.688916,0.311084,Fnatic,Shifters,1.0,1.0,GameModelV5_LGBM+XGB+CAT,ok,,ok
-2027-01-24T17:30:00+00:00,LEC,BO3,Movistar KOI,Team Vitality,0.567328,0.432672,0.567328,0.432672,Movistar KOI,Team Vitality,1.0,1.0,GameModelV5_LGBM+XGB+CAT,ok,,ok
-2027-01-25T16:00:00+00:00,LEC,BO3,G2 Esports,Shifters,0.830323,0.169677,0.830323,0.169677,G2 Esports,Shifters,1.0,1.0,GameModelV5_LGBM+XGB+CAT,ok,,warn:0.738!=0.764
-2027-01-25T18:15:00+00:00,LEC,BO3,Karmine Corp,Team Heretics,0.938681,0.061319,0.938681,0.061319,Karmine Corp,Team Heretics,1.0,1.0,GameModelV5_LGBM+XGB+CAT,ok,,ok
-2027-01-28T16:00:00+00:00,LEC,BO3,Team Vitality,G2 Esports,0.258592,0.741408,0.258592,0.741408,Team Vitality,G2 Esports,1.0,1.0,GameModelV5_LGBM+XGB+CAT,ok,,ok
-2027-01-28T18:15:00+00:00,LEC,BO3,Fnatic,Team Heretics,0.792331,0.207669,0.792331,0.207669,Fnatic,Team Heretics,1.0,1.0,GameModelV5_LGBM+XGB+CAT,ok,,ok
-2027-01-29T16:00:00+00:00,LEC,BO3,Shifters,Team Vitality,0.270214,0.729786,0.270214,0.729786,Shifters,Team Vitality,1.0,1.0,GameModelV5_LGBM+XGB+CAT,ok,,ok
-2027-01-29T18:15:00+00:00,LEC,BO3,GIANTX,Movistar KOI,0.420921,0.579079,0.420921,0.579079,GiantX,Movistar KOI,1.0,1.0,GameModelV5_LGBM+XGB+CAT,ok,,ok
-2027-01-30T16:00:00+00:00,LEC,BO3,SK Gaming,Fnatic,0.319372,0.680628,0.319372,0.680628,SK Gaming,Fnatic,1.0,1.0,GameModelV5_LGBM+XGB+CAT,ok,,ok
-2027-01-30T18:15:00+00:00,LEC,BO3,Natus Vincere,Karmine Corp,0.269653,0.730347,0.269653,0.730347,Natus Vincere,Karmine Corp,1.0,1.0,GameModelV5_LGBM+XGB+CAT,ok,,ok
-2027-01-31T13:00:00+00:00,LEC,BO3,GIANTX,Shifters,0.654594,0.345406,0.654594,0.345406,GiantX,Shifters,1.0,1.0,GameModelV5_LGBM+XGB+CAT,ok,,ok
-2027-01-31T15:15:00+00:00,LEC,BO3,Movistar KOI,Natus Vincere,0.538856,0.461144,0.538856,0.461144,Movistar KOI,Natus Vincere,1.0,1.0,GameModelV5_LGBM+XGB+CAT,ok,,ok
-2027-01-31T17:30:00+00:00,LEC,BO3,G2 Esports,Fnatic,0.792386,0.207614,0.792386,0.207614,G2 Esports,Fnatic,1.0,1.0,GameModelV5_LGBM+XGB+CAT,ok,,ok
-2027-02-01T16:00:00+00:00,LEC,BO3,Team Heretics,SK Gaming,0.32675,0.67325,0.32675,0.67325,Team Heretics,SK Gaming,1.0,1.0,GameModelV5_LGBM+XGB+CAT,ok,,ok
-2027-02-01T18:15:00+00:00,LEC,BO3,Karmine Corp,GIANTX,0.803108,0.196892,0.803108,0.196892,Karmine Corp,GiantX,1.0,1.0,GameModelV5_LGBM+XGB+CAT,ok,,ok
-2027-02-04T16:00:00+00:00,LEC,BO3,SK Gaming,Movistar KOI,0.279409,0.720591,0.279409,0.720591,SK Gaming,Movistar KOI,1.0,1.0,GameModelV5_LGBM+XGB+CAT,ok,,ok
-2027-02-04T18:15:00+00:00,LEC,BO3,Fnatic,Natus Vincere,0.389064,0.610936,0.389064,0.610936,Fnatic,Natus Vincere,1.0,1.0,GameModelV5_LGBM+XGB+CAT,ok,,ok
-2027-02-05T16:00:00+00:00,LEC,BO3,Team Vitality,Team Heretics,0.867017,0.132983,0.867017,0.132983,Team Vitality,Team Heretics,1.0,1.0,GameModelV5_LGBM+XGB+CAT,ok,,ok
-2027-02-05T18:15:00+00:00,LEC,BO3,G2 Esports,SK Gaming,0.88243,0.11757,0.88243,0.11757,G2 Esports,SK Gaming,1.0,1.0,GameModelV5_LGBM+XGB+CAT,ok,,ok
-2027-02-06T16:00:00+00:00,LEC,BO3,Shifters,Movistar KOI,0.243275,0.756725,0.243275,0.756725,Shifters,Movistar KOI,1.0,1.0,GameModelV5_LGBM+XGB+CAT,ok,,ok
-2027-02-06T18:15:00+00:00,LEC,BO3,Team Heretics,GIANTX,0.193118,0.806882,0.193118,0.806882,Team Heretics,GiantX,1.0,1.0,GameModelV5_LGBM+XGB+CAT,ok,,ok
-2027-02-07T13:00:00+00:00,LEC,BO3,SK Gaming,Team Vitality,0.273058,0.726942,0.273058,0.726942,SK Gaming,Team Vitality,1.0,1.0,GameModelV5_LGBM+XGB+CAT,ok,,ok
-2027-02-07T15:15:00+00:00,LEC,BO3,GIANTX,Fnatic,0.530935,0.469065,0.530935,0.469065,GiantX,Fnatic,1.0,1.0,GameModelV5_LGBM+XGB+CAT,ok,,ok
-2027-02-07T17:30:00+00:00,LEC,BO3,Movistar KOI,G2 Esports,0.299781,0.700219,0.299781,0.700219,Movistar KOI,G2 Esports,1.0,1.0,GameModelV5_LGBM+XGB+CAT,ok,,ok
-2027-02-08T16:00:00+00:00,LEC,BO3,Karmine Corp,Shifters,0.895512,0.104488,0.895512,0.104488,Karmine Corp,Shifters,1.0,1.0,GameModelV5_LGBM+XGB+CAT,ok,,ok
-2027-02-08T18:15:00+00:00,LEC,BO3,Natus Vincere,Team Heretics,0.84653,0.15347,0.84653,0.15347,Natus Vincere,Team Heretics,1.0,1.0,GameModelV5_LGBM+XGB+CAT,ok,,ok
-2027-02-20T16:00:00+00:00,LEC,BO3,G2 Esports,Natus Vincere,0.740413,0.259587,0.740413,0.259587,G2 Esports,Natus Vincere,1.0,1.0,GameModelV5_LGBM+XGB+CAT,ok,,ok
-2027-02-20T18:15:00+00:00,LEC,BO3,Team Vitality,Karmine Corp,0.289112,0.710888,0.289112,0.710888,Team Vitality,Karmine Corp,1.0,1.0,GameModelV5_LGBM+XGB+CAT,ok,,ok
-2027-02-21T16:00:00+00:00,LEC,BO3,Natus Vincere,Team Vitality,0.541591,0.458409,0.541591,0.458409,Natus Vincere,Team Vitality,1.0,1.0,GameModelV5_LGBM+XGB+CAT,ok,,ok
-2027-02-21T18:15:00+00:00,LEC,BO3,Karmine Corp,G2 Esports,0.557192,0.442808,0.557192,0.442808,Karmine Corp,G2 Esports,1.0,1.0,GameModelV5_LGBM+XGB+CAT,ok,,ok
+2027-01-15T16:00:00+00:00,LEC,BO3,Team Vitality,GIANTX,0.538148,0.461852,0.538148,0.461852,Team Vitality,GiantX,1.0,1.0,GameModelV5_LGBM+XGB+CAT,ok,,ok
+2027-01-15T18:15:00+00:00,LEC,BO3,Movistar KOI,Karmine Corp,0.284242,0.715758,0.284242,0.715758,Movistar KOI,Karmine Corp,1.0,1.0,GameModelV5_LGBM+XGB+CAT,ok,,ok
+2027-01-16T16:00:00+00:00,LEC,BO3,Shifters,Natus Vincere,0.297325,0.702675,0.297325,0.702675,Shifters,Natus Vincere,1.0,1.0,GameModelV5_LGBM+XGB+CAT,ok,,ok
+2027-01-16T18:15:00+00:00,LEC,BO3,G2 Esports,Team Heretics,0.886987,0.113013,0.886987,0.113013,G2 Esports,Team Heretics,1.0,1.0,GameModelV5_LGBM+XGB+CAT,ok,,ok
+2027-01-17T16:00:00+00:00,LEC,BO3,GIANTX,SK Gaming,0.684187,0.315813,0.684187,0.315813,GiantX,SK Gaming,1.0,1.0,GameModelV5_LGBM+XGB+CAT,ok,,ok
+2027-01-17T18:15:00+00:00,LEC,BO3,Karmine Corp,Fnatic,0.802614,0.197386,0.802614,0.197386,Karmine Corp,Fnatic,1.0,1.0,GameModelV5_LGBM+XGB+CAT,ok,,ok
+2027-01-18T16:00:00+00:00,LEC,BO3,Team Heretics,Shifters,0.338387,0.661613,0.338387,0.661613,Team Heretics,Shifters,1.0,1.0,GameModelV5_LGBM+XGB+CAT,ok,,ok
+2027-01-18T18:15:00+00:00,LEC,BO3,Fnatic,Movistar KOI,0.368299,0.631701,0.368299,0.631701,Fnatic,Movistar KOI,1.0,1.0,GameModelV5_LGBM+XGB+CAT,ok,,ok
+2027-01-21T16:00:00+00:00,LEC,BO3,Shifters,SK Gaming,0.483718,0.516282,0.483718,0.516282,Shifters,SK Gaming,1.0,1.0,GameModelV5_LGBM+XGB+CAT,ok,,ok
+2027-01-21T18:15:00+00:00,LEC,BO3,Natus Vincere,GIANTX,0.594808,0.405192,0.594808,0.405192,Natus Vincere,GiantX,1.0,1.0,GameModelV5_LGBM+XGB+CAT,ok,,ok
+2027-01-22T16:00:00+00:00,LEC,BO3,Team Vitality,Fnatic,0.55586,0.44414,0.55586,0.44414,Team Vitality,Fnatic,1.0,1.0,GameModelV5_LGBM+XGB+CAT,ok,,ok
+2027-01-22T18:15:00+00:00,LEC,BO3,SK Gaming,Karmine Corp,0.088628,0.911372,0.088628,0.911372,SK Gaming,Karmine Corp,1.0,1.0,GameModelV5_LGBM+XGB+CAT,ok,,ok
+2027-01-23T16:00:00+00:00,LEC,BO3,GIANTX,G2 Esports,0.246564,0.753436,0.246564,0.753436,GiantX,G2 Esports,1.0,1.0,GameModelV5_LGBM+XGB+CAT,ok,,ok
+2027-01-23T16:00:00+00:00,CBLOL,BO1,LOS,FURIA,0.5,0.5,0.5,0.5,Lotus,FURIA,0.75,1.0,GameModelV5_LGBM+XGB+CAT,"low_confidence:LOS->Lotus(0.75,fuzzy:lotus)","low_confidence:LOS->Lotus(0.75,fuzzy:lotus)",skipped
+2027-01-23T17:00:00+00:00,CBLOL,BO1,KaBuM! Eports,paiN Gaming,0.5,0.5,0.5,0.5,UTeSports,paiN Gaming,0.667,1.0,GameModelV5_LGBM+XGB+CAT,"low_confidence:KaBuM! Eports->UTeSports(0.67,fuzzy:utesports)","low_confidence:KaBuM! Eports->UTeSports(0.67,fuzzy:utesports)",skipped
+2027-01-23T18:00:00+00:00,CBLOL,BO1,Fluxo W7M,Keyd Stars,0.464535,0.535465,0.464535,0.535465,Fluxo W7M,Keyd Stars,1.0,1.0,GameModelV5_LGBM+XGB+CAT,ok,,ok
+2027-01-23T18:15:00+00:00,LEC,BO3,Team Heretics,Movistar KOI,0.155834,0.844166,0.155834,0.844166,Team Heretics,Movistar KOI,1.0,1.0,GameModelV5_LGBM+XGB+CAT,ok,,ok
+2027-01-23T19:00:00+00:00,CBLOL,BO1,LOUD,paiN Gaming,0.592589,0.407411,0.592589,0.407411,LOUD,paiN Gaming,1.0,1.0,GameModelV5_LGBM+XGB+CAT,ok,,ok
+2027-01-23T20:00:00+00:00,CBLOL,BO1,RED Kalunga,Keyd Stars,0.5,0.5,0.5,0.5,,Keyd Stars,0.0,1.0,GameModelV5_LGBM+XGB+CAT,no_roster:RED Kalunga(no_match:RED Kalunga),no_roster:RED Kalunga(no_match:RED Kalunga),skipped
+2027-01-24T13:00:00+00:00,LEC,BO3,SK Gaming,Natus Vincere,0.25519,0.74481,0.25519,0.74481,SK Gaming,Natus Vincere,1.0,1.0,GameModelV5_LGBM+XGB+CAT,ok,,ok
+2027-01-24T15:15:00+00:00,LEC,BO3,Fnatic,Shifters,0.665266,0.334734,0.665266,0.334734,Fnatic,Shifters,1.0,1.0,GameModelV5_LGBM+XGB+CAT,ok,,ok
+2027-01-24T16:00:00+00:00,CBLOL,BO1,FURIA,LOUD,0.383261,0.616739,0.383261,0.616739,FURIA,LOUD,1.0,1.0,GameModelV5_LGBM+XGB+CAT,ok,,ok
+2027-01-24T17:00:00+00:00,CBLOL,BO1,paiN Gaming,Fluxo W7M,0.630799,0.369201,0.630799,0.369201,paiN Gaming,Fluxo W7M,1.0,1.0,GameModelV5_LGBM+XGB+CAT,ok,,ok
+2027-01-24T17:30:00+00:00,LEC,BO3,Movistar KOI,Team Vitality,0.576201,0.423799,0.576201,0.423799,Movistar KOI,Team Vitality,1.0,1.0,GameModelV5_LGBM+XGB+CAT,ok,,ok
+2027-01-24T18:00:00+00:00,CBLOL,BO1,LOUD,RED Kalunga,0.5,0.5,0.5,0.5,LOUD,,1.0,0.0,GameModelV5_LGBM+XGB+CAT,no_roster:RED Kalunga(no_match:RED Kalunga),no_roster:RED Kalunga(no_match:RED Kalunga),skipped
+2027-01-24T19:00:00+00:00,CBLOL,BO1,Keyd Stars,LOS,0.5,0.5,0.5,0.5,Keyd Stars,Lotus,1.0,0.75,GameModelV5_LGBM+XGB+CAT,"low_confidence:LOS->Lotus(0.75,fuzzy:lotus)","low_confidence:LOS->Lotus(0.75,fuzzy:lotus)",skipped
+2027-01-24T20:00:00+00:00,CBLOL,BO1,Fluxo W7M,KaBuM! Eports,0.5,0.5,0.5,0.5,Fluxo W7M,UTeSports,1.0,0.667,GameModelV5_LGBM+XGB+CAT,"low_confidence:KaBuM! Eports->UTeSports(0.67,fuzzy:utesports)","low_confidence:KaBuM! Eports->UTeSports(0.67,fuzzy:utesports)",skipped
+2027-01-25T16:00:00+00:00,LEC,BO3,G2 Esports,Shifters,0.85092,0.14908,0.85092,0.14908,G2 Esports,Shifters,1.0,1.0,GameModelV5_LGBM+XGB+CAT,ok,,ok
+2027-01-25T18:15:00+00:00,LEC,BO3,Karmine Corp,Team Heretics,0.932382,0.067618,0.932382,0.067618,Karmine Corp,Team Heretics,1.0,1.0,GameModelV5_LGBM+XGB+CAT,ok,,ok
+2027-01-28T16:00:00+00:00,LEC,BO3,Team Vitality,G2 Esports,0.253618,0.746382,0.253618,0.746382,Team Vitality,G2 Esports,1.0,1.0,GameModelV5_LGBM+XGB+CAT,ok,,ok
+2027-01-28T18:15:00+00:00,LEC,BO3,Fnatic,Team Heretics,0.793277,0.206723,0.793277,0.206723,Fnatic,Team Heretics,1.0,1.0,GameModelV5_LGBM+XGB+CAT,ok,,ok
+2027-01-29T16:00:00+00:00,LEC,BO3,Shifters,Team Vitality,0.264386,0.735614,0.264386,0.735614,Shifters,Team Vitality,1.0,1.0,GameModelV5_LGBM+XGB+CAT,ok,,ok
+2027-01-29T18:15:00+00:00,LEC,BO3,GIANTX,Movistar KOI,0.400089,0.599911,0.400089,0.599911,GiantX,Movistar KOI,1.0,1.0,GameModelV5_LGBM+XGB+CAT,ok,,ok
+2027-01-30T16:00:00+00:00,LEC,BO3,SK Gaming,Fnatic,0.314449,0.685551,0.314449,0.685551,SK Gaming,Fnatic,1.0,1.0,GameModelV5_LGBM+XGB+CAT,ok,,ok
+2027-01-30T16:00:00+00:00,CBLOL,BO1,paiN Gaming,Keyd Stars,0.618164,0.381836,0.618164,0.381836,paiN Gaming,Keyd Stars,1.0,1.0,GameModelV5_LGBM+XGB+CAT,ok,,ok
+2027-01-30T17:00:00+00:00,CBLOL,BO1,RED Kalunga,FURIA,0.5,0.5,0.5,0.5,,FURIA,0.0,1.0,GameModelV5_LGBM+XGB+CAT,no_roster:RED Kalunga(no_match:RED Kalunga),no_roster:RED Kalunga(no_match:RED Kalunga),skipped
+2027-01-30T18:00:00+00:00,CBLOL,BO1,KaBuM! Eports,LOUD,0.5,0.5,0.5,0.5,UTeSports,LOUD,0.667,1.0,GameModelV5_LGBM+XGB+CAT,"low_confidence:KaBuM! Eports->UTeSports(0.67,fuzzy:utesports)","low_confidence:KaBuM! Eports->UTeSports(0.67,fuzzy:utesports)",skipped
+2027-01-30T18:15:00+00:00,LEC,BO3,Natus Vincere,Karmine Corp,0.271062,0.728938,0.271062,0.728938,Natus Vincere,Karmine Corp,1.0,1.0,GameModelV5_LGBM+XGB+CAT,ok,,ok
+2027-01-30T19:00:00+00:00,CBLOL,BO1,LOS,RED Kalunga,0.5,0.5,0.5,0.5,Lotus,,0.75,0.0,GameModelV5_LGBM+XGB+CAT,no_roster:RED Kalunga(no_match:RED Kalunga),no_roster:RED Kalunga(no_match:RED Kalunga),skipped
+2027-01-30T20:00:00+00:00,CBLOL,BO1,FURIA,Fluxo W7M,0.66606,0.33394,0.66606,0.33394,FURIA,Fluxo W7M,1.0,1.0,GameModelV5_LGBM+XGB+CAT,ok,,ok
+2027-01-31T13:00:00+00:00,LEC,BO3,GIANTX,Shifters,0.631478,0.368522,0.631478,0.368522,GiantX,Shifters,1.0,1.0,GameModelV5_LGBM+XGB+CAT,ok,,ok
+2027-01-31T15:15:00+00:00,LEC,BO3,Movistar KOI,Natus Vincere,0.553383,0.446617,0.553383,0.446617,Movistar KOI,Natus Vincere,1.0,1.0,GameModelV5_LGBM+XGB+CAT,ok,,ok
+2027-01-31T16:00:00+00:00,CBLOL,BO1,RED Kalunga,KaBuM! Eports,0.5,0.5,0.5,0.5,,UTeSports,0.0,0.667,GameModelV5_LGBM+XGB+CAT,no_roster:RED Kalunga(no_match:RED Kalunga),no_roster:RED Kalunga(no_match:RED Kalunga),skipped
+2027-01-31T17:00:00+00:00,CBLOL,BO1,Keyd Stars,FURIA,0.352268,0.647732,0.352268,0.647732,Keyd Stars,FURIA,1.0,1.0,GameModelV5_LGBM+XGB+CAT,ok,,ok
+2027-01-31T17:30:00+00:00,LEC,BO3,G2 Esports,Fnatic,0.787274,0.212726,0.787274,0.212726,G2 Esports,Fnatic,1.0,1.0,GameModelV5_LGBM+XGB+CAT,ok,,ok
+2027-01-31T18:00:00+00:00,CBLOL,BO1,KaBuM! Eports,LOS,0.5,0.5,0.5,0.5,UTeSports,Lotus,0.667,0.75,GameModelV5_LGBM+XGB+CAT,"low_confidence:KaBuM! Eports->UTeSports(0.67,fuzzy:utesports)+LOS->Lotus(0.75,fuzzy:lotus)","low_confidence:KaBuM! Eports->UTeSports(0.67,fuzzy:utesports)+LOS->Lotus(0.75,fuzzy:lotus)",skipped
+2027-01-31T19:00:00+00:00,CBLOL,BO1,LOUD,Fluxo W7M,0.724219,0.275781,0.724219,0.275781,LOUD,Fluxo W7M,1.0,1.0,GameModelV5_LGBM+XGB+CAT,ok,,ok
+2027-01-31T20:00:00+00:00,CBLOL,BO1,LOS,paiN Gaming,0.5,0.5,0.5,0.5,Lotus,paiN Gaming,0.75,1.0,GameModelV5_LGBM+XGB+CAT,"low_confidence:LOS->Lotus(0.75,fuzzy:lotus)","low_confidence:LOS->Lotus(0.75,fuzzy:lotus)",skipped
+2027-02-01T16:00:00+00:00,LEC,BO3,Team Heretics,SK Gaming,0.326127,0.673873,0.326127,0.673873,Team Heretics,SK Gaming,1.0,1.0,GameModelV5_LGBM+XGB+CAT,ok,,ok
+2027-02-01T18:15:00+00:00,LEC,BO3,Karmine Corp,GIANTX,0.794017,0.205983,0.794017,0.205983,Karmine Corp,GiantX,1.0,1.0,GameModelV5_LGBM+XGB+CAT,ok,,ok
+2027-02-04T16:00:00+00:00,LEC,BO3,SK Gaming,Movistar KOI,0.273625,0.726375,0.273625,0.726375,SK Gaming,Movistar KOI,1.0,1.0,GameModelV5_LGBM+XGB+CAT,ok,,ok
+2027-02-04T18:15:00+00:00,LEC,BO3,Fnatic,Natus Vincere,0.376726,0.623274,0.376726,0.623274,Fnatic,Natus Vincere,1.0,1.0,GameModelV5_LGBM+XGB+CAT,ok,,ok
+2027-02-05T16:00:00+00:00,LEC,BO3,Team Vitality,Team Heretics,0.871251,0.128749,0.871251,0.128749,Team Vitality,Team Heretics,1.0,1.0,GameModelV5_LGBM+XGB+CAT,ok,,ok
+2027-02-05T18:15:00+00:00,LEC,BO3,G2 Esports,SK Gaming,0.881668,0.118332,0.881668,0.118332,G2 Esports,SK Gaming,1.0,1.0,GameModelV5_LGBM+XGB+CAT,ok,,ok
+2027-02-06T16:00:00+00:00,CBLOL,BO1,Keyd Stars,LOUD,0.297949,0.702051,0.297949,0.702051,Keyd Stars,LOUD,1.0,1.0,GameModelV5_LGBM+XGB+CAT,ok,,ok
+2027-02-06T16:00:00+00:00,LEC,BO3,Shifters,Movistar KOI,0.225607,0.774393,0.225607,0.774393,Shifters,Movistar KOI,1.0,1.0,GameModelV5_LGBM+XGB+CAT,ok,,ok
+2027-02-06T17:00:00+00:00,CBLOL,BO1,Fluxo W7M,LOS,0.5,0.5,0.5,0.5,Fluxo W7M,Lotus,1.0,0.75,GameModelV5_LGBM+XGB+CAT,"low_confidence:LOS->Lotus(0.75,fuzzy:lotus)","low_confidence:LOS->Lotus(0.75,fuzzy:lotus)",skipped
+2027-02-06T18:00:00+00:00,CBLOL,BO1,paiN Gaming,RED Kalunga,0.5,0.5,0.5,0.5,paiN Gaming,,1.0,0.0,GameModelV5_LGBM+XGB+CAT,no_roster:RED Kalunga(no_match:RED Kalunga),no_roster:RED Kalunga(no_match:RED Kalunga),skipped
+2027-02-06T18:15:00+00:00,LEC,BO3,Team Heretics,GIANTX,0.187996,0.812004,0.187996,0.812004,Team Heretics,GiantX,1.0,1.0,GameModelV5_LGBM+XGB+CAT,ok,,ok
+2027-02-06T19:00:00+00:00,CBLOL,BO1,FURIA,KaBuM! Eports,0.5,0.5,0.5,0.5,FURIA,UTeSports,1.0,0.667,GameModelV5_LGBM+XGB+CAT,"low_confidence:KaBuM! Eports->UTeSports(0.67,fuzzy:utesports)","low_confidence:KaBuM! Eports->UTeSports(0.67,fuzzy:utesports)",skipped
+2027-02-07T13:00:00+00:00,LEC,BO3,SK Gaming,Team Vitality,0.274359,0.725641,0.274359,0.725641,SK Gaming,Team Vitality,1.0,1.0,GameModelV5_LGBM+XGB+CAT,ok,,ok
+2027-02-07T15:15:00+00:00,LEC,BO3,GIANTX,Fnatic,0.51155,0.48845,0.51155,0.48845,GiantX,Fnatic,1.0,1.0,GameModelV5_LGBM+XGB+CAT,ok,,ok
+2027-02-07T16:00:00+00:00,CBLOL,BO1,RED Kalunga,Fluxo W7M,0.5,0.5,0.5,0.5,,Fluxo W7M,0.0,1.0,GameModelV5_LGBM+XGB+CAT,no_roster:RED Kalunga(no_match:RED Kalunga),no_roster:RED Kalunga(no_match:RED Kalunga),skipped
+2027-02-07T17:00:00+00:00,CBLOL,BO1,LOUD,LOS,0.5,0.5,0.5,0.5,LOUD,Lotus,1.0,0.75,GameModelV5_LGBM+XGB+CAT,"low_confidence:LOS->Lotus(0.75,fuzzy:lotus)","low_confidence:LOS->Lotus(0.75,fuzzy:lotus)",skipped
+2027-02-07T17:30:00+00:00,LEC,BO3,Movistar KOI,G2 Esports,0.294354,0.705646,0.294354,0.705646,Movistar KOI,G2 Esports,1.0,1.0,GameModelV5_LGBM+XGB+CAT,ok,,ok
+2027-02-07T18:00:00+00:00,CBLOL,BO1,paiN Gaming,FURIA,0.504509,0.495491,0.504509,0.495491,paiN Gaming,FURIA,1.0,1.0,GameModelV5_LGBM+XGB+CAT,ok,,ok
+2027-02-07T19:00:00+00:00,CBLOL,BO1,KaBuM! Eports,Keyd Stars,0.5,0.5,0.5,0.5,UTeSports,Keyd Stars,0.667,1.0,GameModelV5_LGBM+XGB+CAT,"low_confidence:KaBuM! Eports->UTeSports(0.67,fuzzy:utesports)","low_confidence:KaBuM! Eports->UTeSports(0.67,fuzzy:utesports)",skipped
+2027-02-08T16:00:00+00:00,LEC,BO3,Karmine Corp,Shifters,0.89153,0.10847,0.89153,0.10847,Karmine Corp,Shifters,1.0,1.0,GameModelV5_LGBM+XGB+CAT,ok,,ok
+2027-02-08T18:15:00+00:00,LEC,BO3,Natus Vincere,Team Heretics,0.850473,0.149527,0.850473,0.149527,Natus Vincere,Team Heretics,1.0,1.0,GameModelV5_LGBM+XGB+CAT,ok,,ok
+2027-02-13T16:00:00+00:00,CBLOL,BO3,TBD,TBD,0.5,0.5,0.5,0.5,,,0.0,0.0,GameModelV5_LGBM+XGB+CAT,no_roster:TBD(placeholder)+TBD(placeholder),no_roster:TBD(placeholder)+TBD(placeholder),skipped
+2027-02-13T19:00:00+00:00,CBLOL,BO3,TBD,TBD,0.5,0.5,0.5,0.5,,,0.0,0.0,GameModelV5_LGBM+XGB+CAT,no_roster:TBD(placeholder)+TBD(placeholder),no_roster:TBD(placeholder)+TBD(placeholder),skipped
+2027-02-14T16:00:00+00:00,CBLOL,BO5,TBD,TBD,0.5,0.5,0.5,0.5,,,0.0,0.0,GameModelV5_LGBM+XGB+CAT,no_roster:TBD(placeholder)+TBD(placeholder),no_roster:TBD(placeholder)+TBD(placeholder),skipped
+2027-02-20T16:00:00+00:00,LEC,BO3,G2 Esports,Natus Vincere,0.741905,0.258095,0.741905,0.258095,G2 Esports,Natus Vincere,1.0,1.0,GameModelV5_LGBM+XGB+CAT,ok,,ok
+2027-02-20T18:15:00+00:00,LEC,BO3,Team Vitality,Karmine Corp,0.311992,0.688008,0.311992,0.688008,Team Vitality,Karmine Corp,1.0,1.0,GameModelV5_LGBM+XGB+CAT,ok,,ok
+2027-02-21T16:00:00+00:00,LEC,BO3,Natus Vincere,Team Vitality,0.544537,0.455463,0.544537,0.455463,Natus Vincere,Team Vitality,1.0,1.0,GameModelV5_LGBM+XGB+CAT,ok,,ok
+2027-02-21T18:15:00+00:00,LEC,BO3,Karmine Corp,G2 Esports,0.564006,0.435994,0.564006,0.435994,Karmine Corp,G2 Esports,1.0,1.0,GameModelV5_LGBM+XGB+CAT,ok,,ok
